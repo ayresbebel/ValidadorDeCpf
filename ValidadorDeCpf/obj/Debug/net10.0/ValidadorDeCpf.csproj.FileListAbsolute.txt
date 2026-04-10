@@ -1,0 +1,14 @@
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.AssemblyInfoInputs.cache
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.AssemblyInfo.cs
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.csproj.CoreCompileInputs.cache
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\bin\Debug\net10.0\ValidadorDeCpf.exe
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\bin\Debug\net10.0\ValidadorDeCpf.deps.json
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\bin\Debug\net10.0\ValidadorDeCpf.runtimeconfig.json
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\bin\Debug\net10.0\ValidadorDeCpf.dll
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\bin\Debug\net10.0\ValidadorDeCpf.pdb
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.dll
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\refint\ValidadorDeCpf.dll
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.pdb
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ValidadorDeCpf.genruntimeconfig.cache
+C:\Users\ayres\source\repos\ValidadorDeCpf\ValidadorDeCpf\obj\Debug\net10.0\ref\ValidadorDeCpf.dll
